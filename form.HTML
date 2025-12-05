@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!--STUDENT REGISTRATION FORM-->  
+  <FORM ACTION="/SUMBIT" METHOD="POST"enctype="MULTIPART/FORM DATA" autocomplete="ON">
+    <LABEL FOR ="NAME">NAME: </LABEL>
+    <INPUT type="TEXT"ID ="NAME"NAME="NAME"placeholder="ENTER YOUR FULL NAME"autocomplete="NAME " required>
+        <BR><BR>
+
+<!--ROLL NUMBER-->
+<LABEL FOR="ROLL NUMBER" >ROLL NUMBER:</LABEL>
+<INPUT TYPE="TEXT"ID="ROLL NUMBER"NAME="ROLL NUMBER"placeholder="ENTER ROLL NUMBER"autocomplete="ROLL NUMBER"REQUIRED>
+    <BR><BR>
+
+        <!--AGE-->
+<LABEL FOR="AGE">AGE:</LABEL>
+<input TYPE="NUMBER"ID="AGE" NAME="AGE " MIN="18"MAX="29" autocomplete="OFF" required>
+<BR><BR>
+<!--DATE OF BIRTH-->
+<label FOR="DOB">DATE OF BIRTH</label>
+<INPUT TYPE="DOB"ID="DOB"NAME="DOB"autocomplete="DOB"REQUIRED>
+    <BR><BR>
+
+
+<!--EMAIL ID-->
+<LABEL FOR ="EMAIL">EMAIL: </LABEL>
+<INPUT TYPE="EMAIL"ID="EMAIL"NAME="EMAIL"placeholder="EXAMPLE@GMAIL.COM"autocomplete="EMAIL" REQUIRED>
+    <BR><BR>
+
+<!--GENDER-->    
+<LABEL FOR ="GENDER"> GENDER</LABEL>
+<INPUT TYPE="RADIO BUTTON"ID="MALE" NAME="GENDER"VALUE="MALE " REQUIRED>
+    <LABEL FOR ="MALE"> MALE:</LABEL>
+<INPUT TYPE="RADIO BUTTON"ID="FEMALE"NAME="GENDER" VALUE="FEMALE"REQUIRED>
+<LABEL FOR ="FEMALE">FEMALE:</LABEL> 
+<BR><BR>
+    
+ <LABEL FOR="--TELEPHONE NUMBER">PHONE:</LABEL>  
+ <INPUT TYPE="TELE" ID="PHONE" NAME="PHONE" pattern="[0-9]{10}"placeholder="10 DIGITS" autocomplete="PHONE" required>
+    <BR><BR>
+
+<!--FILE UPLOAD-->
+<LABEL FOR ="FILE"> UPLOAD DOCUMENT:</LABEL>
+<INPUT TYPE="FILE"ID="FILE"NAME="FILE"REQUIRED>
+<BR><BR>
+
+<!--IMAGE UPLOAD-->
+<LABEL FOR ="IMAGE">UPLOAD IMAGE:</LABEL>
+<INPUT TYPE="IMAGE"ID="IMAGE"NAME="IMAGE"ACCEPT="IMAGE/*" required>
+    <BR><BR>
+
+<!--RANGE-->
+<LABEL FOR="RANGE">SKILL LEVEL:</LABEL>
+<INPUT TYPE="RANGE"ID="RANGE"NAME="SKILL"MIN="0"MAX="100"
+<BR><BR>
+
+    <!--COLOUR PICKER-->
+    <LABEL FOR ="COLOUR"> CHOOSE FAVOURITE COLOUR:</LABEL>
+    <INPUT TYPE="COLOUR"ID="COLOUR"NMAE="FAVCOLOUR">
+    <BR><BR>
+
+<!--CHECKBOX-->
+<LABEL FOR="checkbox">I AGREE TO THE TERMS &CONDITIONS:</LABEL>
+<INPUT TYPE="CHECKBOOX"ID="AGREE" NAME="AGREE"REQUIRED>
+    <BR><BR>
+
+<!--SELECT DROPDOWN-->
+<LABEL FOR="COURSE">SELECT COURSE:</LABEL>
+<select ID="COURSE" NAME="COURSE"REQUIRED>
+<option value="">--CHOOSE--</option>
+<OPTION VALUE="BSC">BSC</OPTION>
+<option VALUE="BA">BA</option>
+<OPTION VALUE="BTECH">BTECH</OPTION>
+<OPTION VALUE="BCOM">BCOM</OPTION>
+</select>
+<BR><BR>
+
+<!--TEXTAREA-->
+<LABEL FOR="COMMENTS">COMMENTS:</LABEL>
+<textarea id="comments" name="comments" rows="4" cols="40" 
+                  placeholder="Enter your message here..." required></textarea>
+<BR><BR>
+
+<!--BUTTONS-->
+<INPUT TYPE="SUMBIT"VALUE="SUMBIT FORM">
+<INPUT TYPE="RESET"VALUE="RESET FORM">
+  </FORM>
+</body>
+</html>
+    <!--TELEPHONE NUMBER-->
